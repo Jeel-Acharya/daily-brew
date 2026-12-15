@@ -1,0 +1,3 @@
+id: kb-015
+topic: caffeine
+text: Our cold brew is regular coffee, not decaf. Caffeine content is listed on the bottle. For personal limits or health questions, advise consulting a doctor.

@@ -1,0 +1,3 @@
+id: kb-016
+topic: support
+text: The support team is available Monday to Saturday, 10 am to 7 pm IST, on WhatsApp and email (support@dailybrew.example).

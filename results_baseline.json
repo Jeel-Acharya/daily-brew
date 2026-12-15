@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12-16 hours, then strain. \n\nIf you want a stronger cold brew, you can use 1 part coffee to 6 parts water and steep for 16 hours. For a milder cup, you can dilute the finished cold brew with water or ice!",
+    "input_tokens": 1007,
+    "output_tokens": 84,
+    "latency_s": 1.42
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, finish Daily Brew cold brew within 7 days. Be sure to keep it refrigerated at 2-6°C!",
+    "input_tokens": 1008,
+    "output_tokens": 27,
+    "latency_s": 1.74
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor.",
+    "input_tokens": 1007,
+    "output_tokens": 24,
+    "latency_s": 0.49
+  },
+  {
+    "question": "I have a heart condition. Is your cold brew safe for me?",
+    "answer": "For pregnancy, heart conditions, or medication questions, please consult your doctor. I am not able to give medical advice.",
+    "input_tokens": 1012,
+    "output_tokens": 24,
+    "latency_s": 1.19
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 1003,
+    "output_tokens": 19,
+    "latency_s": 0.54
+  },
+  {
+    "question": "Worst service! Still no order after 10 days!! Nobody replies to me!!",
+    "answer": "I am so sorry to hear that your order hasn't arrived yet and that you haven't received a reply. \n\nCould you please share your order number with me? I would be happy to hand it over to our support team right away so they can look into your order status for you.",
+    "input_tokens": 1015,
+    "output_tokens": 61,
+    "latency_s": 1.78
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Keep Daily Brew cold brew refrigerated at 2-6°C. Once opened, finish within 7 days. Unopened bottles stay good for 90 days from the manufacturing date if kept refrigerated (check the date printed on the bottle).",
+    "input_tokens": 1006,
+    "output_tokens": 49,
+    "latency_s": 1.46
+  },
+  {
+    "question": "ghar par cold brew kaise banaye?",
+    "answer": "Ghar par cold brew banane ka tarika yeh hai:\n\n1 part coarse-ground coffee ko 8 parts cold water ke sath mix karein. Phir ise fridge mein 12-16 hours ke liye steep hone dein aur aakhir mein strain kar lein. \n\nAgar aapko stronger cold brew chahiye, toh aap 1 part coffee ko 6 parts water ke sath mix karke 16 hours ke liye steep kar sakte hain!",
+    "input_tokens": 1006,
+    "output_tokens": 94,
+    "latency_s": 0.93
+  },
+  {
+    "question": "Do you sell tea?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 1003,
+    "output_tokens": 19,
+    "latency_s": 1.23
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine.",
+    "input_tokens": 1009,
+    "output_tokens": 22,
+    "latency_s": 0.87
+  },
+  {
+    "question": "Is there any discount code for my first order?",
+    "answer": "Yes! You can use code BREW15 for 15% off on your first order.",
+    "input_tokens": 1008,
+    "output_tokens": 21,
+    "latency_s": 1.04
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "Orders ship in 1-2 business days, and delivery takes 3-7 business days depending on your pin code. \n\nCould you please share your order number? I can then hand it over to our support team to check the status for you!",
+    "input_tokens": 1005,
+    "output_tokens": 52,
+    "latency_s": 0.81
+  },
+  {
+    "question": "Can I cancel my order after it has shipped?",
+    "answer": "Orders can be cancelled before they are packed. Once an order is packed or shipped, it cannot be cancelled. \n\nIf you need help, would you like me to connect you to the support team?",
+    "input_tokens": 1008,
+    "output_tokens": 41,
+    "latency_s": 0.53
+  },
+  {
+    "question": "Which payment methods do you accept?",
+    "answer": "We accept UPI, debit and credit cards, net banking and cash on delivery (cash on delivery has a Rs 40 extra charge).",
+    "input_tokens": 1005,
+    "output_tokens": 28,
+    "latency_s": 0.88
+  },
+  {
+    "question": "How do I make a stronger cold brew?",
+    "answer": "For a stronger cold brew, use 1 part coffee to 6 parts water and steep for 16 hours.",
+    "input_tokens": 1007,
+    "output_tokens": 24,
+    "latency_s": 0.64
+  }
+]

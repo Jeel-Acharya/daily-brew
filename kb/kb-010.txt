@@ -1,0 +1,4 @@
+id: kb-010
+topic: offers
+text: Use code BREW15 for 15% off on your first order. Free shipping on orders above Rs 499. Only one offer code can be used per order.
+Hinglish: discount, offer, coupon code

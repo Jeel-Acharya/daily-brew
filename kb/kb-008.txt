@@ -1,0 +1,3 @@
+id: kb-008
+topic: brewing
+text: For a stronger cold brew, use 1 part coffee to 6 parts water and steep for 16 hours. For a milder cup, dilute the finished cold brew with water or ice.

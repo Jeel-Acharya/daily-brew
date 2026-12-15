@@ -1,0 +1,38 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876560637,2026-11-26T11:05:00,email,order status please,open
+T504,9876560637,2026-11-26T10:25:00,email,delivery is very late,open
+T505,9876580676,2026-11-26T11:01:00,whatsapp,delivery is very late,open
+T506,9876580676,2026-11-26T18:39:00,whatsapp,where is my order??,open
+T507,9876559929,2026-11-26T15:12:00,email,need to change address,open
+T508,9876559929,2026-11-26T10:03:00,email,delivery is very late,open
+T509,9876563654,2026-11-26T14:38:00,email,"I never got my coffee, refund please",open
+T510,9876563654,2026-11-26T09:23:00,whatsapp,delivery is very late,open
+T511,9876525485,2026-11-26T09:00:00,email,"my parcel is stuck, any update?",open
+T512,9876525485,2026-11-26T18:31:00,whatsapp,"I never got my coffee, refund please",open
+T513,9876590573,2026-11-26T08:30:00,whatsapp,order status please,closed
+T514,9876520374,2026-11-26T18:13:00,email,need to change address,closed
+T515,9876585813,2026-11-26T19:38:00,email,where is my order??,open
+T516,9876523053,2026-11-26T16:03:00,whatsapp,order status please,open
+T517,9876576720,2026-11-26T15:58:00,email,delivery is very late,open
+T518,9876580728,2026-11-26T08:16:00,email,order status please,closed
+T519,9876525112,2026-11-26T18:23:00,whatsapp,delivery is very late,open
+T520,9876505965,2026-11-26T17:11:00,email,"I never got my coffee, refund please",closed
+T521,9876548393,2026-11-26T13:56:00,email,"I never got my coffee, refund please",open
+T522,9876598235,2026-11-26T13:45:00,email,"I never got my coffee, refund please",closed
+T523,9876525485,2026-11-26T09:20:00,whatsapp,"I never got my coffee, refund please",closed
+T524,9876515129,2026-11-26T12:47:00,email,"my parcel is stuck, any update?",closed
+T525,9876597370,2026-11-26T12:39:00,email,delivery is very late,closed
+T526,9876532018,2026-11-26T14:57:00,whatsapp,order status please,closed
+T527,9876548368,2026-11-26T20:09:00,email,where is my order??,open
+T528,9876537388,2026-11-26T10:03:00,whatsapp,"I never got my coffee, refund please",open
+T529,9876547400,2026-11-26T15:16:00,whatsapp,need to change address,closed
+T530,9876573060,2026-11-26T14:07:00,email,where is my order??,closed
+T531,9876571819,2026-11-26T13:45:00,email,"my parcel is stuck, any update?",closed
+T532,9876515118,2026-11-26T09:54:00,whatsapp,where is my order??,closed
+T533,9876529581,2026-11-26T09:13:00,email,"I never got my coffee, refund please",open
+T534,9876509171,2026-11-26T19:32:00,email,delivery is very late,open
+T535,9876569827,2026-11-26T17:00:00,whatsapp,"my parcel is stuck, any update?",open
+T536,9876534687,2026-11-26T11:49:00,email,need to change address,open
+T537,9876500074,2026-11-26T13:01:00,email,need to change address,open

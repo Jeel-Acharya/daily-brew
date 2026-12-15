@@ -1,0 +1,3 @@
+id: kb-011
+topic: orders
+text: Orders can be cancelled before they are packed. Once an order is packed or shipped, it cannot be cancelled. Contact the support team for help.

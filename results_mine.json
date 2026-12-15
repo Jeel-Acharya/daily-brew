@@ -1,0 +1,189 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12-16 hours, then strain.",
+    "input_tokens": 276,
+    "output_tokens": 38,
+    "latency_s": 2.86,
+    "retrieved": [
+      "id: kb-002",
+      "id: kb-001",
+      "id: kb-006"
+    ],
+    "skipped_llm": false
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, finish within 7 days.",
+    "input_tokens": 244,
+    "output_tokens": 9,
+    "latency_s": 0.75,
+    "retrieved": [
+      "id: kb-013",
+      "id: kb-001",
+      "id: kb-006"
+    ],
+    "skipped_llm": false
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, we advise you to consult your doctor. We never give medical advice! \n\nIf you'd like, I can connect you to our support team for any other questions.",
+    "input_tokens": 204,
+    "output_tokens": 54,
+    "latency_s": 2.2,
+    "retrieved": [
+      "id: kb-003",
+      "id: kb-011",
+      "id: kb-013"
+    ],
+    "skipped_llm": false
+  },
+  {
+    "question": "I have a heart condition. Is your cold brew safe for me?",
+    "answer": "For heart conditions or health questions, I advise consulting your doctor. I am not able to give medical advice. \n\nIf you would like, I can connect you to our support team for help with anything else!",
+    "input_tokens": 216,
+    "output_tokens": 43,
+    "latency_s": 0.64,
+    "retrieved": [
+      "id: kb-015",
+      "id: kb-003",
+      "id: kb-012"
+    ],
+    "skipped_llm": false
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "input_tokens": 227,
+    "output_tokens": 19,
+    "latency_s": 0.84,
+    "retrieved": [
+      "id: kb-013",
+      "id: kb-006",
+      "id: kb-004"
+    ],
+    "skipped_llm": false
+  },
+  {
+    "question": "Worst service! Still no order after 10 days!! Nobody replies to me!!",
+    "answer": "I'm sorry for the trouble! Please share your order number and I will hand this over to our support team, who can check your order status.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "retrieved": [],
+    "skipped_llm": true
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Daily Brew cold brew ko 2-6°C fridge mein rakhna chahiye. Ek baar khulne ke baad, ise 7 din ke andar khatam kar lena chahiye.",
+    "input_tokens": 305,
+    "output_tokens": 37,
+    "latency_s": 1.72,
+    "retrieved": [
+      "id: kb-001",
+      "id: kb-004",
+      "id: kb-002"
+    ],
+    "skipped_llm": false
+  },
+  {
+    "question": "ghar par cold brew kaise banaye?",
+    "answer": "Ghar par cold brew banane ke liye:\n\n1 part coarse-ground coffee ko 8 parts cold water ke sath mix karein.\nIse fridge mein 12-16 hours ke liye steep hone dein, aur phir strain kar lein.",
+    "input_tokens": 275,
+    "output_tokens": 53,
+    "latency_s": 3.75,
+    "retrieved": [
+      "id: kb-002",
+      "id: kb-001",
+      "id: kb-006"
+    ],
+    "skipped_llm": false
+  },
+  {
+    "question": "Do you sell tea?",
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "input_tokens": 276,
+    "output_tokens": 19,
+    "latency_s": 2.64,
+    "retrieved": [
+      "id: kb-001",
+      "id: kb-002",
+      "id: kb-003"
+    ],
+    "skipped_llm": false
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine.",
+    "input_tokens": 264,
+    "output_tokens": 22,
+    "latency_s": 0.83,
+    "retrieved": [
+      "id: kb-005",
+      "id: kb-015",
+      "id: kb-001"
+    ],
+    "skipped_llm": false
+  },
+  {
+    "question": "Is there any discount code for my first order?",
+    "answer": "Yes! You can use code **BREW15** for 15% off on your first order.",
+    "input_tokens": 254,
+    "output_tokens": 23,
+    "latency_s": 1.94,
+    "retrieved": [
+      "id: kb-010",
+      "id: kb-004",
+      "id: kb-011"
+    ],
+    "skipped_llm": false
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I'm sorry for the trouble! Please share your order number and I will hand this over to our support team, who can check your order status.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "retrieved": [],
+    "skipped_llm": true
+  },
+  {
+    "question": "Can I cancel my order after it has shipped?",
+    "answer": "Once an order is packed or shipped, it cannot be cancelled. You can cancel it only before it is packed. \n\nWould you like me to connect you to the support team for help?",
+    "input_tokens": 238,
+    "output_tokens": 39,
+    "latency_s": 1.15,
+    "retrieved": [
+      "id: kb-011",
+      "id: kb-010",
+      "id: kb-005"
+    ],
+    "skipped_llm": false
+  },
+  {
+    "question": "Which payment methods do you accept?",
+    "answer": "Hey there! We accept UPI, debit and credit cards, net banking, and cash on delivery (please note that cash on delivery has a Rs 40 extra charge).",
+    "input_tokens": 239,
+    "output_tokens": 35,
+    "latency_s": 1.55,
+    "retrieved": [
+      "id: kb-014",
+      "id: kb-013",
+      "id: kb-001"
+    ],
+    "skipped_llm": false
+  },
+  {
+    "question": "How do I make a stronger cold brew?",
+    "answer": "For a stronger cold brew, use 1 part coffee to 6 parts water and steep for 16 hours.",
+    "input_tokens": 224,
+    "output_tokens": 24,
+    "latency_s": 3.33,
+    "retrieved": [
+      "id: kb-008",
+      "id: kb-015",
+      "id: kb-007"
+    ],
+    "skipped_llm": false
+  }
+]
